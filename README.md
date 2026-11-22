@@ -2,35 +2,27 @@
 
 A starter set of context files that keeps Claude Code on track across long sessions. Instead of re-explaining your project in chat, you write it down once and let `CLAUDE.md` point Claude to it.
 
-## What's inside
+## Templates
 
-```
-template1/
-├── CLAUDE.md                    # Index: tells Claude what to read, and in what order
-└── context/
-    ├── project-overview.md      # What you're building, goals, scope
-    ├── architecture.md          # Stack, system boundaries, storage, invariants
-    ├── ui-context.md            # Theme, colors, typography, component conventions
-    ├── code-standards.md        # Implementation rules and conventions
-    ├── ai-workflow-rules.md     # How to scope, split, and deliver work
-    └── progress-tracker.md      # Current phase, done / next, open questions
-```
+| Template | Approach | Best for |
+| -------- | -------- | -------- |
+| [`template1/`](./template1) | `CLAUDE.md` index plus six small files in `context/` | Short, focused docs you edit one concern at a time |
+| [`template2/`](./template2) | One `AGENTS.md` with all rules, `CLAUDE.md` imports it, plus an approve-then-build `prompts/` loop | Strict, repeatable delivery with a paper trail |
 
-Every file is a skeleton with `[placeholders]`. Replace them with your project's details.
+Each template has its own README with its file layout and setup steps.
 
-## How to use it
+## How to use
 
 1. Click **Use this template** on GitHub, or download the repo as a ZIP.
-2. Copy `template1/CLAUDE.md` and `template1/context/` into the root of your project.
-3. Fill in the placeholders, starting with `project-overview.md` and `architecture.md`.
-4. Start Claude Code in your project. `CLAUDE.md` is loaded automatically and sends Claude to the context files.
-5. Keep `progress-tracker.md` current. It's what lets you resume work in a fresh session.
+2. Copy the contents of the template you want into the root of your project.
+3. Replace the `[placeholders]`, starting with the overview and architecture sections.
+4. Start Claude Code in your project.
 
 ## Why it works
 
 - **Context lives in files, not in chat.** It survives `/clear`, `/compact`, and new sessions.
 - **Small, single-purpose files.** Claude reads what it needs, and you edit one concern at a time.
-- **A living tracker.** Each session ends with the next one already briefed.
+- **A living record.** Each session ends with the next one already briefed.
 
 ## Thanks
 
